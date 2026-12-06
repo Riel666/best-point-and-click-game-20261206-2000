@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #14100c; }
+#stage { position: relative; width: 1280px; height: 800px; margin: 0 auto; overflow: hidden;
+  font-family: Georgia, 'Times New Roman', serif; color: #f2ead2; }
+#game { display: block; width: 1280px; height: 800px; }
+#title { position: absolute; top: 12px; left: 16px; max-width: 260px; pointer-events: none;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.8); }
+#title h1 { margin: 0; font-size: 22px; font-weight: normal; letter-spacing: 0.5px; color: #ffe9b0; }
+#title p { margin: 4px 0 0; font-size: 13px; font-style: italic; color: #d8c9a3; }
+#tooltip { position: absolute; z-index: 5; padding: 4px 10px; border: 1px solid #d9b36a; border-radius: 4px;
+  background: rgba(20,14,8,0.92); color: #ffe9b0; font-size: 14px; pointer-events: none; white-space: nowrap; }
+#dialogue { position: absolute; left: 0; right: 0; bottom: 76px; min-height: 64px; padding: 12px 20px;
+  background: rgba(20,14,8,0.88); border-top: 2px solid #8a6d3b; font-size: 18px; line-height: 1.45; }
+#speaker { color: #ffd76a; font-weight: bold; margin-right: 10px; }
+#inventory { position: absolute; left: 0; right: 0; bottom: 0; height: 64px; display: flex; align-items: center;
+  gap: 12px; padding: 0 20px; background: #241a10; border-top: 2px solid #8a6d3b; }
+.inv-label { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #d8c9a3; }
+.slot { width: 150px; height: 46px; display: flex; align-items: center; gap: 8px; padding: 0 10px;
+  border: 2px dashed #6b5636; border-radius: 6px; background: rgba(0,0,0,0.3); }
+.slot.filled { border-style: solid; border-color: #d9b36a; background: rgba(217,179,106,0.12); }
+.slot svg { display: none; flex: none; }
+.slot.filled svg { display: block; }
+.slot-name { font-size: 15px; color: #9c8a68; }
+.slot.filled .slot-name { color: #ffe9b0; }
+#win { position: absolute; top: 44%; left: 50%; transform: translate(-50%, -50%); padding: 18px 34px;
+  background: rgba(20,14,8,0.92); border: 2px solid #ffd76a; border-radius: 8px;
+  font-size: 24px; color: #ffe9b0; text-align: center; z-index: 6; }
